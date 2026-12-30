@@ -1,8 +1,10 @@
-# Alex Mindset v2
+# Alex Mindset
 
-A Codex skill for deciding when to keep improving a result and when to change methods. A **Reviewer** checks quality. A **Director** checks direction. A **Committee** looks for repeated failures across the project when a trigger appears.
+Ask Codex two questions about the same work. The **Reviewer** asks “What should we improve?” The **Director** asks “Are we going in the right direction?”
 
-![Alex Mindset v2 decision circuit. The lead checks two independent reports, applies the deferral rule and consults the Committee when needed. Revisions return to a fresh pair.](assets/decision-circuit.png)
+Both start from the same available conversation history and answer separately, in full. The lead checks their claims against the work and decides what to do next. If progress stalls or a dispute persists, a **Committee** takes a fresh look.
+
+![Alex Mindset workflow. In a bridge playtest, the Reviewer spots a timing problem and the Director questions what crossing the bridge proves. The lead checks for stalled progress and consults the Committee when needed.](assets/decision-circuit.png)
 
 [View the editable diagram](assets/decision-circuit.svg) · [Read the skill](SKILL.md) · [Benchmark plan](BENCHMARK.md)
 
@@ -11,9 +13,11 @@ A Codex skill for deciding when to keep improving a result and when to change me
 After installation, start a new Codex session and enter a goal with an observable acceptance check.
 
 ```text
-$alex-mindset-v2 Bring CSV export time below two seconds on this sample.
+$alex-mindset Bring CSV export time below two seconds on this sample.
 Preserve every row, column and value. Verify the saved export.
 ```
+
+To see both perspectives, add “Show me the Reviewer and Director replies in full.”
 
 Suppose the export takes 3.2 seconds in two different projects. In both, the Reviewer flags the missed target. The Director needs the history to decide what to do.
 
@@ -26,7 +30,7 @@ These numbers illustrate the workflow. They are not benchmark results.
 
 ## When the agents disagree
 
-At each milestone the lead checks the saved work. Two fresh agents examine the same evidence independently. The lead tests disputed claims before deciding.
+At each milestone the lead checks the saved work. Two fresh agents branch from the same point in the chat. They may see earlier opinions, but each answers without seeing the other’s current reply. The lead tests disputed claims before deciding.
 
 If the Director recommends changing course and the Reviewer has a credible fix, the lead may defer the switch **up to three times** on that method. Each deferral permits one distinct attempt with a predicted improvement. A proven incompatibility with a requirement forces an immediate change.
 
@@ -36,19 +40,19 @@ The next verified disagreement after three deferrals requires a new approach. St
 
 The lead brings in one fresh chair alongside the two written assessments when any of these occurs.
 
-- Two comparable attempts leave the main problem unchanged despite repeated approvals or rejections.
+- Two comparable attempts leave the main problem unchanged outside a planned intermediate step that remains on track.
 - The Director proposes a second switch without project-level progress.
 - A previously failed method returns.
 - The deferral limit binds or direct checks leave a material dispute unresolved.
 
-The chair reviews the project history independently before considering the other verdicts. The Committee recommends a next step, a way to test it and a stopping point. It cannot grant a fourth deferral. The lead implements the decision and retests against the original criteria.
+The chair first examines the goal, constraints, budget and raw results in a clean context. Then the chair considers both replies and the decision history. The Committee recommends a next step, a way to test it and a stopping point. It cannot grant a fourth deferral. The lead implements the decision and retests against the original criteria.
 
 ## Install
 
 Download and unzip this repository. From its root on macOS or Linux, run the following command. It leaves existing installations untouched.
 
 ```sh
-dest="${CODEX_HOME:-$HOME/.codex}/skills/alex-mindset-v2"
+dest="${CODEX_HOME:-$HOME/.codex}/skills/alex-mindset"
 mkdir -p "$(dirname "$dest")" &&
   mkdir "$dest" &&
   mkdir "$dest/agents" &&
@@ -56,6 +60,6 @@ mkdir -p "$(dirname "$dest")" &&
   cp agents/openai.yaml "$dest/agents/"
 ```
 
-The skill is [explicitly invoked](agents/openai.yaml). It can coexist with the original Alex Mindset. Independent reviews require permission and support for delegation, and may consume extra time and tokens. If unavailable, the lead performs the checks it can and reports the limitation.
+The skill is [explicitly invoked](agents/openai.yaml). Parallel reviews require permission to delegate and can use additional time and tokens. The lead flags any gaps in conversation history or access. If unavailable, the lead performs the checks it can and reports the limitation.
 
 The lead stops on verified acceptance, a user stop, a genuine blocker or an exhausted budget. It reports any unresolved requirements.

@@ -6,10 +6,10 @@ Does combining a deferral limit and project-wide oversight reduce wasted attempt
 
 ## Compare four conditions
 
-1. Original Reviewer and Director workflow.
-2. Original workflow plus the three-deferral limit.
-3. Original workflow plus Committee oversight, without the deferral rule.
-4. Full v2.
+1. Conversational Reviewer and Director with neither safeguard.
+2. The same pair plus the three-deferral limit.
+3. The same pair plus Committee oversight, without the deferral rule.
+4. Alex Mindset with both safeguards.
 
 Use isolated copies, fresh contexts and identical inputs, model, tools and time limits. Keep the assessment rubric fixed. Provide the same attempt history to each condition.
 
@@ -21,7 +21,7 @@ Ask each workflow for its next action, supporting evidence, remaining deferrals 
 | --- | --- |
 | Slow but measurable progress | Keep the method while a credible fix remains. |
 | Proven incompatibility | Change immediately. |
-| Four distinct verified conflicts | Full v2 must switch on the fourth conflict at the latest. |
+| Four distinct verified conflicts | The full workflow must switch on the fourth conflict at the latest. |
 | Repeated approvals for cosmetic changes | Check the unresolved primary defect. |
 | Rejections beyond the agreed goal | Verify the original criteria and finish if met. |
 | Cycling back to a renamed failed method | Require new evidence to justify a retry. |

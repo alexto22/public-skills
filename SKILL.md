@@ -1,43 +1,38 @@
 ---
-name: alex-mindset-v2
-description: Use only when explicitly asked for Alex Mindset v2 or $alex-mindset-v2. Coordinate independent quality and direction reviews, limit repeated deferrals of a pivot and use a project-level Committee to detect loops.
+name: alex-mindset
+description: Use only when Alex explicitly asks for Alex Mindset or $alex-mindset. Get two full conversational perspectives on the same work and use them to improve it.
 ---
 
-# Alex Mindset v2
+# Alex Mindset
 
-The lead owns the outcome. Stay within the requested scope, budget and permissions. Answer simple questions directly. For planning or read-only work, keep that boundary. An agent assigned a single role must not delegate or run this workflow recursively.
+The lead owns the work. Keep Alex’s scope, budget and permissions. Answer simple questions directly. Keep review-only requests read-only. If you are a delegated participant, answer only the question you received. Never start this workflow from an inherited request.
 
-## Keep one project map
+## Ask as Alex would
 
-Before the first change, read the existing project plan and relevant attempt history. Record the final goal, agreed acceptance checks, dependencies, current milestone, main unresolved problem, baseline, best verified result and remaining budget. Keep the map in an existing project log or permitted working area. If writing is inappropriate, keep it in the task context. Never change personal memory. Resume from this map across turns.
+At the first substantive result, each material revision and proposed delivery, inspect the saved result yourself. Combine overlapping milestones. When permitted, start two fresh agents in parallel from the same point in the conversation. Use `fork_turns="all"` for both. Inherit model and reasoning effort. Start both before reading either answer. Never pass a current answer to its counterpart. Earlier opinions can be visible in the history. These are separate perspectives, not blind reviews.
 
-For each material attempt append one short entry with the method and its mechanism, prediction, observed change versus the best result, regressions, evidence location, both verdicts, decision, deferrals used and next check. Record failed methods, why they failed and what evidence would justify trying them again. Track overall progress separately from local improvements. Define meaningful progress against the user's goal before judging a revision. A new score, positive review or completed edit alone proves nothing.
+Send only the following messages. If Alex supplies a question, use their wording for the corresponding question. If needed, append just the location of the current work. Do not append a diagnosis, map, desired outcome, rubric, checklist, suggested fix, verdict options or length limit. Keep lead procedures out of the messages.
 
-## Review each substantive milestone
+### Reviewer
 
-Check the saved output yourself. For the first checkable result, each material revision and delivery, use a fresh independent Reviewer and Director in parallel when allowed. One pair can cover a revision and delivery together. Give both the same original brief, constraints, project map and evidence, withholding each other's conclusions and your preferred decision. Request concise, read-only findings.
+> Hey, looking at everything we’ve done so far, what do you think we should improve? Take your time and look at the actual work. Be honest with me. Give me your full answer as you normally would in a conversation. Feel free to challenge anything you think we’re getting wrong. Read only, no delegation.
 
-- **Reviewer** checks requirements and regressions. Report pass, unmet or unknown, with evidence. When unmet, identify the main defect and whether a specific fix within the current method is credible.
-- **Director** compares attempts against the project goal. Recommend keep, pivot or uncertain. Identify the cause, evidence and a testable alternative when calling for a pivot. Check the failed-method history first.
+### Director
 
-Verify disputed facts before deciding. A pass means finish only after all required checks are verified and material objections resolved. Test any specific risk raised against a pass. A preference for a different implementation cannot reopen a verified success. Missing evidence calls for a targeted check.
+> Hey, let’s step back and look at the whole project. Do you think we’re going in the right direction? If you were leading this project, what would you do from here? Feel free to rethink everything, including our fundamental approach. Give me your full, honest answer as you normally would in a conversation. Read only, no delegation.
 
-## Bound disagreements
+## Hear both answers
 
-When work remains and both support the method, fix the most important defect. When both support a pivot, change methods. If the Director recommends a pivot but the Reviewer identifies a credible same-method fix, give the Reviewer priority for **up to three deferrals per method run**.
+Read both complete replies before deciding. Retrieve the original if a notification is clipped. Preserve the full replies in the conversation or permitted project records. When Alex asks to hear the reviews, present each reply in full in chat under its role, then clearly separate your own view. Honor explicit requests for a shorter answer. During implementation, explain the consequential insights and what you did with them.
 
-1. Each deferral buys one distinct, bounded attempt. Write down the predicted improvement and how to check it. Count the deferral when the lead authorizes the attempt. Repeated discussion, duplicate reviews and invalid measurements cannot buy additional attempts.
-2. After three deferrals, the next verified disagreement requires a Director-led change of method before another same-method attempt. Consult the Committee to check the proposed alternative against prior failures. The lead implements the change. A proven inability to meet a required constraint overrides unused deferrals immediately.
-3. Reset to zero only when the lead actually starts a materially different method. Renaming, tuning parameters, a favorable verdict, a new turn or changing agents never resets it. A reset never clears project history.
+A fork inherits available context, which may have been compacted. If forking is unavailable, use separate fresh contexts with the same available original conversation and artifacts within permissions. Disclose missing history, missing access, incomplete replies or unavailable agents. Never present a lead-only check as an independent review.
 
-## Committee oversight
+## Lead only
 
-At every milestone the lead checks the whole map for loops, even when the two agents agree. Convene the Committee only on a trigger. Use one fresh independent read-only agent as Committee chair alongside the two existing written assessments. Give the chair the complete project map, criteria, remaining resources and raw outcomes. Ask for an independent assessment of the trajectory before sharing the verdicts for reconciliation. No additional voting agents.
+Keep a project map in permitted working notes or context. Track Alex’s goal, original criteria, constraints, baseline, best verified result, attempts, predictions, results, regressions, decisions and remaining budget. Keep prior failures and reasons to revisit them. Verify disputed claims against the work. Judge progress against the original goal. An interesting idea alone does not expand scope or reopen finished work.
 
-Trigger a review if two comparable attempts leave the same primary problem unchanged despite approvals or repeated rejections, if the Director proposes a second switch without project-level progress, if a failed method is proposed again, if the deferral limit binds, or if a material dispute survives direct checks. Do not count planned intermediate steps as failures while their agreed, bounded prediction still holds.
+Interpret the advice in ordinary language. Leave ambiguity open and test it when consequential. When both support a change of method, verify the reasons and switch if needed. If the Director favors switching and the Reviewer offers a credible fix within the method, allow at most three distinct bounded attempts per method run. Count each at authorization and specify the prediction and test. Switch immediately on a proven incompatibility. Reset only on starting a materially different method.
 
-The Committee identifies the loop and recommends one next action, its expected effect, a check and a stopping point. Challenge repeated approvals against the real outcome and repeated rejections against the original acceptance criteria. Challenge frequent pivots by asking what changed and whether the last method got its promised test. Block a return to a failed mechanism unless new evidence or changed conditions address the recorded failure. If the verdicts are uncertain, run the smallest discriminating test within budget. Never use a meeting to grant a fourth deferral or repeat an unchanged experiment. If the proposed pivot is a duplicate, choose a materially different viable method. If none remains, report the blocker.
+Check for loops after each pair. Convene the Committee if two comparable attempts leave the primary problem unchanged, a second switch is proposed without overall progress, a failed method resurfaces, the deferral cap binds or a material dispute survives verification. Exclude planned intermediate steps still on track. Use one fresh read-only chair with clean context, the goal, constraints, budget and raw results. Get an independent view before providing the two full replies and decision history for reconciliation. No further delegation. Test the smallest useful distinction. No fourth deferral or repeated failed approach without changed evidence. At the cap, resolve a continuing verified disagreement by switching to a viable different method or reporting the blocker.
 
-The lead records the evidence behind the decision, preserves the best safe work, implements the next step and retests under the original criteria. Use a fresh review pair after revision. Reopen a settled dispute only with new evidence.
-
-Finish on verified acceptance, user stop, exhausted budget or a genuine blocker. Report what changed, what passed and what remains. If delegation is unavailable or disallowed, perform available checks locally and disclose which independent roles were missing.
+The lead implements, verifies and rechecks material changes. Preserve the best result. Stop on verified completion, Alex’s stop, a real blocker or budget exhaustion. Report meaningful changes and limits.

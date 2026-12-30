@@ -37,15 +37,22 @@ Use $skill-installer to install skills/alex-mindset-v2 from https://github.com/a
 
 ## [Alex Explainer](skills/alex-explainer/SKILL.md)
 
-Turn a technical explanation into plain language while keeping the details that matter. Use it for a single sentence, a comparison or a full article.
+Alex Explainer rewrites technical passages in everyday language. It keeps the writer’s point of view and explains unfamiliar ideas one step at a time.
 
-[Install](#install-alex-explainer) · [Writing reference](skills/alex-explainer/references/writing.md) · [Long-form example](#a-shorter-version-of-a-scientific-essay)
+Each demo shows the original on the left and the edited rewrite on the right. **Click any image to read it full size.**
 
-### A shorter version of a scientific essay
+<table>
+  <tr>
+    <td width="25%" valign="top" align="center"><strong>Personal essay</strong><br><a href="docs/alex-explainer/01-personal-essay.png"><img src="docs/alex-explainer/01-personal-essay.png" width="100%" alt="Snyder recalls how he chose which drugs to study. Original and rewrite side by side."></a></td>
+    <td width="25%" valign="top" align="center"><strong>Chemistry</strong><br><a href="docs/alex-explainer/02-chemistry.png"><img src="docs/alex-explainer/02-chemistry.png" width="100%" alt="A catalyst changes where two rings join. Original and rewrite side by side."></a></td>
+    <td width="25%" valign="top" align="center"><strong>Computation</strong><br><a href="docs/alex-explainer/03-computation.png"><img src="docs/alex-explainer/03-computation.png" width="100%" alt="AlphaDev finds a shorter way to sort numbers. Original and rewrite side by side."></a></td>
+    <td width="25%" valign="top" align="center"><strong>Finance</strong><br><a href="docs/alex-explainer/04-finance.png"><img src="docs/alex-explainer/04-finance.png" width="100%" alt="A group of stocks signals a market turn in a historical test. Original and rewrite side by side."></a></td>
+  </tr>
+</table>
 
-Alex Explainer condensed Solomon H. Snyder’s [*Molecules of Madness*](https://doi.org/10.1016/j.cell.2009.12.020) (*Cell*, 2009) from **3,068 words to 353**. The full essay and rewrite differ in length by 88.5%. The graphic pairs selected passages so you can compare how each version tells the story.
+[Install](#install-alex-explainer) · [Writing reference](skills/alex-explainer/references/writing.md)
 
-![Excerpts from Snyder’s essay alongside the rewrite, from his first research question to his advice for young scientists.](docs/alex-explainer/molecules-of-madness.png)
+The excerpts come from [Snyder’s essay](https://doi.org/10.1016/j.cell.2009.12.020), [Zhang et al.](https://doi.org/10.1038/s41586-026-11391-w), [Mankowitz et al.](https://doi.org/10.1038/s41586-023-06004-9) and [Spelta et al.](https://doi.org/10.1038/s41467-020-15356-z). The last three demos adapt articles published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ### Install Alex Explainer
 

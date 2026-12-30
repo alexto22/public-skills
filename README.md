@@ -43,10 +43,12 @@ Each demo shows the original on the left and the edited rewrite on the right. **
 
 <table>
   <tr>
-    <td width="25%" valign="top" align="center"><strong>Personal essay</strong><br><a href="docs/alex-explainer/01-personal-essay.png"><img src="docs/alex-explainer/01-personal-essay.png" width="100%" alt="Snyder recalls how he chose which drugs to study. Original and rewrite side by side."></a></td>
-    <td width="25%" valign="top" align="center"><strong>Chemistry</strong><br><a href="docs/alex-explainer/02-chemistry.png"><img src="docs/alex-explainer/02-chemistry.png" width="100%" alt="A catalyst changes where two rings join. Original and rewrite side by side."></a></td>
-    <td width="25%" valign="top" align="center"><strong>Computation</strong><br><a href="docs/alex-explainer/03-computation.png"><img src="docs/alex-explainer/03-computation.png" width="100%" alt="AlphaDev finds a shorter way to sort numbers. Original and rewrite side by side."></a></td>
-    <td width="25%" valign="top" align="center"><strong>Finance</strong><br><a href="docs/alex-explainer/04-finance.png"><img src="docs/alex-explainer/04-finance.png" width="100%" alt="A group of stocks signals a market turn in a historical test. Original and rewrite side by side."></a></td>
+    <td width="50%" valign="top" align="center"><strong>Personal essay</strong><br><a href="docs/alex-explainer/01-personal-essay.png"><img src="docs/alex-explainer/01-personal-essay.png" width="100%" alt="Snyder recalls how he chose which drugs to study. Original and rewrite side by side."></a></td>
+    <td width="50%" valign="top" align="center"><strong>Chemistry</strong><br><a href="docs/alex-explainer/02-chemistry.png"><img src="docs/alex-explainer/02-chemistry.png" width="100%" alt="A catalyst changes where two rings join. Original and rewrite side by side."></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center"><strong>Computation</strong><br><a href="docs/alex-explainer/03-computation.png"><img src="docs/alex-explainer/03-computation.png" width="100%" alt="AlphaDev finds a shorter way to sort numbers. Original and rewrite side by side."></a></td>
+    <td width="50%" valign="top" align="center"><strong>Finance</strong><br><a href="docs/alex-explainer/04-finance.png"><img src="docs/alex-explainer/04-finance.png" width="100%" alt="A group of stocks signals a market turn in a historical test. Original and rewrite side by side."></a></td>
   </tr>
 </table>
 

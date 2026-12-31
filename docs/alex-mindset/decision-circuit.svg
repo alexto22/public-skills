@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1260" width="1120" height="1260" role="img" aria-labelledby="title desc"><title id="title">Alex Mindset</title><desc id="desc">Two agents branch from one conversation. The lead checks whether the Committee needs to review a stall or dispute before deciding.</desc>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r=".85" fill="#38516e" opacity=".48"/></pattern>
+<marker id="a0" orient="auto" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse"><path d="M0 0 10 5 0 10Z" fill="#a8bdd5"/></marker><marker id="a1" orient="auto" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse"><path d="M0 0 10 5 0 10Z" fill="#77baff"/></marker><marker id="a2" orient="auto" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse"><path d="M0 0 10 5 0 10Z" fill="#c0a0ff"/></marker><marker id="a3" orient="auto" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse"><path d="M0 0 10 5 0 10Z" fill="#5fe1b8"/></marker><marker id="a4" orient="auto" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse"><path d="M0 0 10 5 0 10Z" fill="#78bcff"/></marker><marker id="a5" orient="auto" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse"><path d="M0 0 10 5 0 10Z" fill="#ffc070"/></marker></defs><rect width="1120" height="1260" fill="#0b1727"/><rect width="1120" height="1260" fill="url(#grid)"/><text x="46" y="60" font-family="Arial,sans-serif" font-size="44" font-weight="700" text-anchor="start" fill="#ecf3fe" letter-spacing="-0.65">Alex Mindset</text>
+<text x="1074" y="54" font-family="Menlo,monospace" font-size="16" font-weight="700" text-anchor="end" fill="#bfcee0" letter-spacing="1">CODEX  /  WORKFLOW</text>
+<path d="M46 83H1074" stroke="#405775" stroke-width="1.4" fill="none" />
+<text x="560" y="133" font-family="Arial,sans-serif" font-size="37" font-weight="700" text-anchor="middle" fill="#ecf3fe" letter-spacing="-0.65">One conversation, two questions</text>
+<text x="560" y="169" font-family="Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#bfcee0" letter-spacing="0">Two agents start from the same chat history and answer separately, in full.</text>
+<rect x="103" y="201" width="914" height="113" rx="8" stroke="#405775" stroke-width="1.5" fill="#12243a"/>
+<text x="130" y="233" font-family="Menlo,monospace" font-size="16" font-weight="700" text-anchor="start" fill="#5fe1b8" letter-spacing="1">GAME PLAYTEST  /  ILLUSTRATIVE EXAMPLE WITH SHORTENED REPLIES</text>
+<text x="130" y="268" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#ecf3fe" letter-spacing="-0.65">“I want players to discover that the bell changes which path is safe.”</text>
+<text x="130" y="296" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#bfcee0" letter-spacing="0">Five of six crossed before the first bell. Only one could explain the rule.</text>
+<path d="M560 314V341H295V366" stroke="#77baff" stroke-width="2.5" fill="none" marker-end="url(#a1)"/>
+<rect x="46" y="370" width="498" height="267" rx="8" stroke="#77baff" stroke-width="1.5" fill="#12243a"/>
+<text x="72" y="406" font-family="Menlo,monospace" font-size="18" font-weight="700" text-anchor="start" fill="#77baff" letter-spacing="1">REVIEWER</text>
+<text x="72" y="451" font-family="Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#ecf3fe" letter-spacing="-0.65">“What should we improve?”</text>
+<path d="M72 476h446" stroke="#405775" stroke-width="1.4" fill="none" />
+<text x="72" y="512" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#ecf3fe" letter-spacing="0">A player can cross in four seconds.</text>
+<text x="72" y="538" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#ecf3fe" letter-spacing="0">The bell rings at six. Brighter planks</text>
+<text x="72" y="564" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#ecf3fe" letter-spacing="0">won’t help players see a change they</text>
+<text x="72" y="590" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#ecf3fe" letter-spacing="0">missed. Let them see the paths switch</text>
+<text x="72" y="616" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#ecf3fe" letter-spacing="0">as they approach the bridge.</text>
+<path d="M295 637V664H560V689" stroke="#77baff" stroke-width="2.5" fill="none" marker-end="url(#a1)"/>
+<path d="M560 314V341H825V366" stroke="#c0a0ff" stroke-width="2.5" fill="none" marker-end="url(#a2)"/>
+<rect x="576" y="370" width="498" height="267" rx="8" stroke="#c0a0ff" stroke-width="1.5" fill="#12243a"/>
+<text x="602" y="406" font-family="Menlo,monospace" font-size="18" font-weight="700" text-anchor="start" fill="#c0a0ff" letter-spacing="1">DIRECTOR</text>
+<text x="602" y="451" font-family="Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#ecf3fe" letter-spacing="-0.65">“Are we going in the right direction?”</text>
+<path d="M602 476h446" stroke="#405775" stroke-width="1.4" fill="none" />
+<text x="602" y="512" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#ecf3fe" letter-spacing="0">We’re measuring who gets across.</text>
+<text x="602" y="538" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#ecf3fe" letter-spacing="0">What we want to know is who can</text>
+<text x="602" y="564" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#ecf3fe" letter-spacing="0">predict the switch. Try a second bridge</text>
+<text x="602" y="590" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#ecf3fe" letter-spacing="0">with different timing and watch what</text>
+<text x="602" y="616" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#ecf3fe" letter-spacing="0">players do before the bell.</text>
+<path d="M825 637V664H560V689" stroke="#c0a0ff" stroke-width="2.5" fill="none" marker-end="url(#a2)"/>
+<circle cx="560" cy="341" r="5" fill="#bfcee0"/><circle cx="560" cy="664" r="5" fill="#bfcee0"/><rect x="103" y="694" width="914" height="124" rx="8" stroke="#5fe1b8" stroke-width="1.5" fill="#12243a"/>
+<text x="130" y="728" font-family="Menlo,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#5fe1b8" letter-spacing="1">LEAD</text>
+<text x="130" y="764" font-family="Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#ecf3fe" letter-spacing="-0.65">Read both replies, check the evidence and decide what to test.</text>
+<text x="130" y="796" font-family="Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#bfcee0" letter-spacing="0">Here, show the first switch earlier. Then check whether players anticipate the next one.</text>
+<path d="M315 818V878" stroke="#5fe1b8" stroke-width="2.5" fill="none" marker-end="url(#a3)"/>
+<rect x="46" y="882" width="442" height="193" rx="8" stroke="#526b86" stroke-width="1.5" fill="#12243a"/><rect x="598" y="854" width="476" height="250" rx="8" stroke="#ffc070" stroke-width="2" fill="#291f19"/><text x="72" y="918" font-family="Menlo,monospace" font-size="17" font-weight="700" letter-spacing="1" fill="#5fe1b8" text-anchor="start">LEAD CHECK</text>
+<text x="72" y="959" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="-0.55" fill="#ecf3fe" text-anchor="start">Does the Committee need</text>
+<text x="72" y="990" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="-0.55" fill="#ecf3fe" text-anchor="start">to step in?</text>
+<text x="72" y="1027" font-family="Arial,sans-serif" font-size="21" font-weight="400" letter-spacing="0" fill="#bfcee0" text-anchor="start">Look for stalled progress, repeated</text>
+<text x="72" y="1053" font-family="Arial,sans-serif" font-size="21" font-weight="400" letter-spacing="0" fill="#bfcee0" text-anchor="start">mistakes or unresolved disagreements.</text>
+<path d="M488 979H594" stroke="#ffc070" stroke-width="2.5" fill="none" marker-end="url(#a5)"/>
+<text x="523" y="967" font-family="Menlo,monospace" font-size="17" font-weight="700" letter-spacing="1" fill="#ffc070" text-anchor="start">YES</text>
+<text x="624" y="890" font-family="Menlo,monospace" font-size="18" font-weight="700" letter-spacing="1" fill="#ffc070" text-anchor="start">COMMITTEE</text>
+<text x="624" y="928" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="-0.55" fill="#ecf3fe" text-anchor="start">“What keeps us stuck?”</text>
+<text x="624" y="964" font-family="Arial,sans-serif" font-size="21" font-weight="400" letter-spacing="0" fill="#ecf3fe" text-anchor="start">A fresh chair checks the results before</text>
+<text x="624" y="990" font-family="Arial,sans-serif" font-size="21" font-weight="400" letter-spacing="0" fill="#ecf3fe" text-anchor="start">reading the replies and past decisions.</text>
+<path d="M624 1010H1048" stroke="#775335" stroke-width="1.4"/><text x="624" y="1037" font-family="Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" fill="#ffc070" text-anchor="start">If only one in six still gets it after two tries,</text>
+<text x="624" y="1062" font-family="Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" fill="#ffc070" text-anchor="start">watch the next run. Can players see both</text>
+<text x="624" y="1087" font-family="Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" fill="#ffc070" text-anchor="start">paths when the bell rings?</text>
+<path d="M315 1075V1142" stroke="#5fe1b8" stroke-width="2.5" fill="none" marker-end="url(#a3)"/>
+<text x="332" y="1115" font-family="Menlo,monospace" font-size="17" font-weight="700" letter-spacing="1" fill="#5fe1b8" text-anchor="start">NO</text>
+<path d="M836 1104V1142" stroke="#ffc070" stroke-width="2.5" fill="none" marker-end="url(#a5)"/>
+<rect x="103" y="1146" width="914" height="92" rx="8" fill="#12243a" stroke="#5fe1b8" stroke-width="1.5"/><text x="560" y="1185" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="-0.55" fill="#ecf3fe" text-anchor="middle">The lead decides whether to finish, refine or switch methods.</text>
+<text x="560" y="1217" font-family="Arial,sans-serif" font-size="21" font-weight="400" letter-spacing="0" fill="#bfcee0" text-anchor="middle">After a material change, retest the work and ask a fresh pair.</text>
+</svg>

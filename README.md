@@ -1,39 +1,77 @@
 # Alex’s Codex skills
 
-1. [Alex Mindset v2](#alex-mindset-v2) helps you decide when to keep refining a result and when to change methods.
+1. [Alex Mindset](#alex-mindset) helps you decide when to keep refining a result and when to change methods.
 2. [Alex Explainer](#alex-explainer) makes technical writing easier to understand.
 
-## [Alex Mindset v2](skills/alex-mindset-v2/SKILL.md)
+## [Alex Mindset](skills/alex-mindset/SKILL.md)
 
-The **Reviewer** checks whether the result meets your requirements. The **Director** checks whether the method is getting you closer. The **Lead** verifies both reports and checks the project history for repeated mistakes.
+Ask Codex two questions about the same work. The **Reviewer** asks “What should we improve?” The **Director** asks “Are we going in the right direction?”
 
-[Install](#install-alex-mindset-v2) · [Editable diagram](docs/alex-mindset-v2/decision-circuit.svg) · [Benchmark plan](docs/alex-mindset-v2/BENCHMARK.md)
+Both start from the same available conversation history and answer separately, in full. The lead checks their claims against the work and decides what to do next. If progress stalls or a dispute persists, a **Committee** takes a fresh look.
 
-![Alex Mindset v2 decision flow. Independent quality and direction checks guide the Lead’s choice to finish, refine or switch methods. Revisions return for fresh review.](docs/alex-mindset-v2/decision-circuit.png)
+![Alex Mindset workflow. In a bridge playtest, the Reviewer spots a timing problem and the Director questions what crossing the bridge proves. The lead checks for stalled progress and consults the Committee when needed.](docs/alex-mindset/decision-circuit.png)
 
-### When should Codex switch methods?
+[Install](#install-alex-mindset) · [View the editable diagram](docs/alex-mindset/decision-circuit.svg) · [Read the skill](skills/alex-mindset/SKILL.md) · [Benchmark plan](docs/alex-mindset/BENCHMARK.md)
+
+### Try it
+
+After installation, start a new Codex session and enter a goal with an observable acceptance check.
 
 ```text
-$alex-mindset-v2 Bring CSV export time below two seconds on this sample.
+$alex-mindset Bring CSV export time below two seconds on this sample.
 Preserve every row, column and value. Verify the saved export.
 ```
 
-Imagine two runs that both end at **3.2 seconds**. The Reviewer flags the same missed target in both. The Director looks at how each run got there.
+To see both perspectives, add “Show me the Reviewer and Director replies in full.”
 
-| Export times in seconds | What changed? | Next step |
+Suppose the export takes 3.2 seconds in two different projects. In both, the Reviewer flags the missed target. The Director needs the history to decide what to do.
+
+| Comparable timings | What the Director sees | Next step |
 | --- | --- | --- |
-| 6.1 → 4.4 → 3.2 | Larger batches keep saving time. | Try one larger batch and verify the file again. |
-| 3.2 → 3.2 → 3.2 | Two batch changes saved no time. | Ask the Committee to check past attempts. Measure where the export spends its time before choosing another method. |
+| 6.1 → 4.4 → 3.2 seconds | Larger batches are helping. | Test another batch size and check the output. |
+| 3.2 → 3.2 → 3.2 seconds | Batch size has stopped helping. | Check the project map for a loop. Profile the bottleneck before trying another method. |
 
-These timings illustrate the decision. We haven’t run the benchmark yet.
+These numbers illustrate the workflow. They are not benchmark results.
 
-If the Director recommends switching, the Reviewer can propose **up to three distinct fixes** with the current method. Each gets one test. If they still disagree after three, the Committee checks the proposed alternative and the Lead switches methods. A proven dead end forces an immediate switch. Only a real change of method resets the count.
+### When the agents disagree
 
-### Install Alex Mindset v2
+At each milestone the lead checks the saved work. Two fresh agents branch from the same point in the chat. They may see earlier opinions, but each answers without seeing the other’s current reply. The lead tests disputed claims before deciding.
+
+If the Director recommends changing course and the Reviewer has a credible fix, the lead may defer the switch **up to three times** on that method. Each deferral permits one distinct attempt with a predicted improvement. A proven incompatibility with a requirement forces an immediate change.
+
+The next verified disagreement after three deferrals requires a new approach. Starting a materially different method resets the counter. The project map retains the history of failed attempts.
+
+### When the Committee meets
+
+The lead brings in one fresh chair alongside the two written assessments when any of these occurs.
+
+- Two comparable attempts leave the main problem unchanged outside a planned intermediate step that remains on track.
+- The Director proposes a second switch without project-level progress.
+- A previously failed method returns.
+- The deferral limit binds or direct checks leave a material dispute unresolved.
+
+The chair first examines the goal, constraints, budget and raw results in a clean context. Then the chair considers both replies and the decision history. The Committee recommends a next step, a way to test it and a stopping point. It cannot grant a fourth deferral. The lead implements the decision and retests against the original criteria.
+
+### Install Alex Mindset
 
 ```text
-Use $skill-installer to install skills/alex-mindset-v2 from https://github.com/alexto22/skills.
+Use $skill-installer to install skills/alex-mindset from https://github.com/alexto22/skills.
 ```
+
+Download and unzip this repository. From the skills/alex-mindset folder on macOS or Linux, run the following command. It leaves existing installations untouched.
+
+```sh
+dest="${CODEX_HOME:-$HOME/.codex}/skills/alex-mindset"
+mkdir -p "$(dirname "$dest")" &&
+  mkdir "$dest" &&
+  mkdir "$dest/agents" &&
+  cp SKILL.md "$dest/" &&
+  cp agents/openai.yaml "$dest/agents/"
+```
+
+The skill is [explicitly invoked](skills/alex-mindset/agents/openai.yaml). Parallel reviews require permission to delegate and can use additional time and tokens. The lead flags any gaps in conversation history or access. If unavailable, the lead performs the checks it can and reports the limitation.
+
+The lead stops on verified acceptance, a user stop, a genuine blocker or an exhausted budget. It reports any unresolved requirements.
 
 ## [Alex Explainer](skills/alex-explainer/SKILL.md)
 

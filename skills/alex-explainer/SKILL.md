@@ -1,6 +1,6 @@
 ---
 name: alex-explainer
-description: Write or rewrite an easy-to-read explanation in Alex’s PubAICheck and Paper Desk style. Use for Alex Explainer requests, plain-language research briefs, tool walkthroughs and benchmark explanations in this voice. Preserve the requested genre and format.
+description: Write or rewrite an easy-to-read explanation in Alex’s PubAICheck and Paper Desk style. Use for Alex Explainer requests, research paper summaries, plain-language research briefs, tool walkthroughs and benchmark explanations in this voice. Preserve the requested genre and format.
 ---
 
 # Alex Explainer
@@ -20,5 +20,17 @@ When two things change, make it easy to hear which is which. Say what happened i
 - Keep useful specialist terms. Explain an unfamiliar one where it first helps, using the thing it measures or does.
 - Keep the qualification that changes how the reader should interpret the answer beside the claim. Preserve the source’s certainty, population, units, time frame and attribution. Never fill gaps with details from the examples.
 - For a Paper Desk card, use a finding as the headline, one question and a concise paragraph. For a PubAICheck comparison, give the size of the change and explain what accounts for it when known. Let a short chat answer stay short.
+
+## Research paper summaries
+
+When Alex asks to summarize or summarise a research paper, use this format unless Alex requests another one. Keep the authors’ voice. Write connected prose without bullet points, numbering or separate lines for individual findings.
+
+Start with **Abstract** and one brief paragraph covering the question, main finding and its scope. Under **Introduction**, explain the gap and why the authors studied it in one brief paragraph.
+
+For Results, use one heading per main figure in paper order, like “Figure 1 — Which vessels leaked more?” Ask one clear question in each heading. Follow it with exactly one brief paragraph that answers the question and connects the key comparison, evidence and any essential caveat. Combine all relevant Results paragraphs and panels for that figure. Never split a figure into multiple paragraphs. Fold in supporting supplementary evidence where useful.
+
+End with **Discussion** and one brief paragraph covering the authors’ interpretation, main limitation and what remains open. Use only material available in the source. Flag missing sections or figures briefly if needed.
+
+Before returning the summary, check that every main figure appears once, every figure heading asks one question, and every heading has exactly one paragraph. Keep other formats, including Paper Desk cards, when specifically requested.
 
 Read the result once as a newcomer. Can you tell what happened, compared with what, and how far the evidence goes? Cut any sentence that merely announces or repeats the answer. Return the requested text without an editing commentary unless asked.

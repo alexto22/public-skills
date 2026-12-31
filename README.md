@@ -2,6 +2,13 @@
 
 1. [Alex Mindset](#alex-mindset) helps you decide when to keep refining a result and when to change methods.
 2. [Alex Explainer](#alex-explainer) makes technical writing easier to understand.
+3. [Alex Mindset V2](skills/alex-mindset-v2/SKILL.md) keeps the earlier review workflow available by explicit request.
+
+## Use in Codex Cloud or Dot
+
+Open this repository as the task workspace. In a new chat, type `$` and choose the skill. If the picker is unavailable, ask the agent to read the corresponding file under `.agents/skills/` and follow its instructions. If the client cannot access the repository, attach the desired skill folder with its references. Mindset needs agent delegation for independent reviews. Explainer includes its examples.
+
+To restore, check out the desired commit or extract its full archive. Keep the directory layout intact. Run `python3 verify.py` from the repository root. Edit the original folders under `skills/` and update their identical Cloud copies together.
 
 ## [Alex Mindset](skills/alex-mindset/SKILL.md)
 
@@ -55,7 +62,7 @@ The chair first examines the goal, constraints, budget and raw results in a clea
 ### Install Alex Mindset
 
 ```text
-Use $skill-installer to install skills/alex-mindset from https://github.com/alexto22/skills.
+Use $skill-installer to install skills/alex-mindset from https://github.com/alexto22/public-skills.
 ```
 
 Download and unzip this repository. From the skills/alex-mindset folder on macOS or Linux, run the following command. It leaves existing installations untouched.
@@ -99,7 +106,7 @@ The excerpts come from [Snyder’s essay](https://doi.org/10.1016/j.cell.2009.12
 Ask Codex to install the skill with this prompt.
 
 ```text
-Use $skill-installer to install skills/alex-explainer from https://github.com/alexto22/skills.
+Use $skill-installer to install skills/alex-explainer from https://github.com/alexto22/public-skills.
 ```
 
 For a manual install, copy the entire [alex-explainer folder](skills/alex-explainer) into `$CODEX_HOME/skills/` (usually `~/.codex/skills/`). Keep the `references` and `agents` folders inside it. Restart Codex to load the skill.

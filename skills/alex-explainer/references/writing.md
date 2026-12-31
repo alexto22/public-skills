@@ -6,7 +6,7 @@
 
 ### PubAICheck makes an abstract distinction visible
 
-From the [PubAICheck README](https://github.com/alexto22/PubAICheck#readme)
+From the PubAICheck README
 
 > For example, the software can show that two panels share an image. The AI review checks whether the authors described a shared control.
 
@@ -14,11 +14,11 @@ Each sentence gives someone a job. The first tells you what the software sees. T
 
 ### Paper Desk starts with a question the reader might ask
 
-From the [Paper Desk README](https://github.com/alexto22/paper-desk#readme)
+From the Paper Desk README
 
 > Which edition should I use?
 
-The question gives the comparison a purpose. The [daily brief instructions](https://github.com/alexto22/paper-desk/blob/main/AGENTS.md) use a similar rhythm for research. Put the finding in the headline. Ask one question that goes a step further. Answer it in a full sentence, then use two to four sentences for the evidence and its limits. Keep those sentences together as one paragraph.
+The question gives the comparison a purpose. The daily brief instructions use a similar rhythm for research. Put the finding in the headline. Ask one question that goes a step further. Answer it in a full sentence, then use two to four sentences for the evidence and its limits. Keep those sentences together as one paragraph.
 
 ## Examples to write from
 

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Alex Explainer"
+  short_description: "Explain results and tools in Alex’s plain, precise style"

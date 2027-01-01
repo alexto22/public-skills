@@ -83,7 +83,7 @@ The lead stops on verified acceptance, a user stop, a genuine blocker or an exha
 
 Alex Explainer rewrites technical passages in everyday language. It keeps the writer’s point of view and explains unfamiliar ideas one step at a time.
 
-Each demo shows the original on the left and the edited rewrite on the right. **Click any image to read it full size.**
+Read the passage on the left and the edited rewrite on the right. Physics starts with a technical paraphrase. The other three examples use original excerpts. **Click any image to read it full size.**
 
 <table>
   <tr>
@@ -92,13 +92,13 @@ Each demo shows the original on the left and the edited rewrite on the right. **
   </tr>
   <tr>
     <td width="50%" valign="top" align="center"><strong>Computation</strong><br><a href="docs/alex-explainer/03-computation.png"><img src="docs/alex-explainer/03-computation.png" width="100%" alt="AlphaDev finds a shorter way to sort numbers. Original and rewrite side by side."></a></td>
-    <td width="50%" valign="top" align="center"><strong>Finance</strong><br><a href="docs/alex-explainer/04-finance.png"><img src="docs/alex-explainer/04-finance.png" width="100%" alt="A group of stocks signals a market turn in a historical test. Original and rewrite side by side."></a></td>
+    <td width="50%" valign="top" align="center"><strong>Physics</strong><br><a href="docs/alex-explainer/04-physics.png"><img src="docs/alex-explainer/04-physics.png" width="100%" alt="How warm could a material get and still carry current without resistance? Technical paraphrase and plain-language rewrite side by side."></a></td>
   </tr>
 </table>
 
 [Install](#install-alex-explainer) · [Writing reference](skills/alex-explainer/references/writing.md)
 
-The excerpts come from [Snyder’s essay](https://doi.org/10.1016/j.cell.2009.12.020), [Zhang et al.](https://doi.org/10.1038/s41586-026-11391-w), [Mankowitz et al.](https://doi.org/10.1038/s41586-023-06004-9) and [Spelta et al.](https://doi.org/10.1038/s41467-020-15356-z). The last three demos adapt articles published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The first three examples use excerpts from [Snyder’s essay](https://doi.org/10.1016/j.cell.2009.12.020), [Zhang et al.](https://doi.org/10.1038/s41586-026-11391-w) and [Mankowitz et al.](https://doi.org/10.1038/s41586-023-06004-9). The Chemistry and Computation articles are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Both columns in Physics describe the findings of [Song et al.](https://doi.org/10.1038/s41586-026-11438-y) in our own words.
 
 ### Install Alex Explainer
 

@@ -1,6 +1,6 @@
 ---
 name: alex-explainer
-description: Write or rewrite an easy-to-read explanation in Alex’s PubAICheck and Paper Desk style. Use for Alex Explainer requests, research paper summaries, plain-language research briefs, tool walkthroughs and benchmark explanations in this voice. Preserve the requested genre and format.
+description: Write or rewrite an easy-to-read explanation in Alex’s PubAICheck and Paper Desk style. Use for Alex Explainer requests, research paper summaries and visualisations, plain-language research briefs, tool walkthroughs and benchmark explanations in this voice. Preserve the requested genre and format.
 ---
 
 # Alex Explainer
@@ -21,9 +21,20 @@ When two things change, make it easy to hear which is which. Say what happened i
 - Keep the qualification that changes how the reader should interpret the answer beside the claim. Preserve the source’s certainty, population, units, time frame and attribution. Never fill gaps with details from the examples.
 - For a Paper Desk card, use a finding as the headline, one question and a concise paragraph. For a PubAICheck comparison, give the size of the change and explain what accounts for it when known. Let a short chat answer stay short.
 
-## Research paper summaries
+## Paper visualisations
 
-When Alex asks to summarize or summarise a research paper, use this format unless Alex requests another one. Keep the authors’ voice. Write connected prose without bullet points, numbering or separate lines for individual findings.
+When the user requests a visualisation, visualization, infographic or PNG of a paper or its summary, use the [landscape example](references/landscape.html). Apply this format only to visual output. A reference to Paper Desk for style alone still calls for the full visual summary. Use the short, one-question card only when specifically requested. Follow explicit format, language and orientation choices.
+
+- Start with the existing explanation if supplied or approved. Preserve its voice, sequence, comparisons, numbers and caveats. If starting from a paper, draft the full summary first. For visuals, replace the text summary’s question headings with short descriptive headings. Never force prompts or a teaser into the design.
+- Default to one white landscape PNG. Set the subject and source above a large title. Span the opening synthesis across the page. Put Abstract and Introduction side by side, then flow the numbered main figures down the left column and down the right in paper order. Close with full-width Discussion and the citation. Keep one concise paragraph per section and per figure. Use a dark serif title, sans-serif body, restrained teal emphasis, thin rules and pale diagram backgrounds.
+- Give each main figure one explanatory visual beside or above its paragraph. Choose a schematic, comparison or measured result that clarifies that figure. Keep units, groups, denominators and uncertainty clear. Distinguish predictions from observations. Adapt the number of rows to the paper. If it becomes crowded, continue on matching landscape pages before sacrificing legibility or evidence.
+- Work on a copy. Replace every example-specific fact, label, diagram and citation. Verify them against the supplied source. Render and inspect the entire saved PNG at reading size for wrapping, clipping, correct order and readable labels. Show the preview and link the full-resolution file.
+
+The example is self-contained HTML with inline SVG. Open locally in a browser. For a reproducible export use the [renderer](references/render.cjs) with Node.js, Playwright and Chrome or Chromium installed. Run `node references/render.cjs input.html output.png` from the skill folder. Alternatively capture the full page at 2000 CSS pixels wide and 2× scale in a browser. The reference renders at 4000 × 2736 with the original fonts. Allow height to follow content. To restore, extract the complete alex-explainer folder with agents and references intact. Fonts and browser software come from the host. Recheck line breaks after restoring.
+
+## Research paper summaries (text)
+
+When Alex asks to summarize or summarise a research paper, use this format for prose. For a visual version follow Paper visualisations above. Respect any other requested format. Keep the authors’ voice. Write connected prose without bullet points, numbering or separate lines for individual findings.
 
 Open with one brief, standalone paragraph synthesizing the entire paper. Place it after any title and citation, before **Abstract**. Lead with the main finding. Connect the most telling evidence across figures to what the finding means and what remains uncertain. Include a number or time point when it makes the comparison clearer. Write it so someone who stops here understands the whole story.
 

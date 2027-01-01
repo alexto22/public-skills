@@ -6,7 +6,7 @@ skills = root/'.agents/skills'
 def contents(path):
     return {p.relative_to(path):p.read_bytes() for p in path.rglob('*') if p.is_file() and p.name!='.DS_Store'}
 assert contents(skills)==contents(root/'skills'), 'Update both copies'
-assert len(list(skills.glob('*/SKILL.md')))==3
+assert len(list(skills.glob('*/SKILL.md')))==2
 for p in skills.rglob('*'):
     assert not p.is_symlink()
     if not p.is_file(): continue
@@ -17,4 +17,4 @@ for p in skills.rglob('*'):
     for link in re.findall(r'\]\(([^)]+)\)',text):
         f=(p.parent/urllib.parse.unquote(link)).resolve()
         assert skills in f.parents and f.is_file(),f
-print('3 public skills match their Cloud copies. All skill links resolve locally.')
+print('2 public skills match their Cloud copies. All skill links resolve locally.')

@@ -2,7 +2,6 @@
 
 1. [Alex Mindset](#alex-mindset) helps you decide when to keep refining a result and when to change methods.
 2. [Alex Explainer](#alex-explainer) makes technical writing easier to understand.
-3. [Alex Mindset V2](skills/alex-mindset-v2/SKILL.md) keeps the earlier review workflow available by explicit request.
 
 ## Use in Codex Cloud or Dot
 

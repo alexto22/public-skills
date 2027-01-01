@@ -1,7 +1,0 @@
-interface:
-  display_name: "Alex Mindset v2"
-  short_description: "Review quality, track direction and break project loops"
-  default_prompt: "Use $alex-mindset-v2 to improve this project and verify progress against its goals."
-
-policy:
-  allow_implicit_invocation: false
